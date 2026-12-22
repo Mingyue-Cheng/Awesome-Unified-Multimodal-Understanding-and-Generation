@@ -112,6 +112,10 @@ Below are recent works that integrate multimodal understanding and generation in
   *Chameleon Team*  
   **Key Insight**: Employs mixed-modal early fusion and foundation model architectures to unify understanding and generation, driving simplicity and flexibility.
 
+- **[Ψ-0.6 (2026)](https://arxiv.org/abs/2610.32177)**<br>
+  *Khai Loong Aw et al.*<br>
+  **Key Insight**: One autoregressive transformer generates and reads visual tokens, learning when to imagine a new view to answer a question.
+
 ### AR + Diffusion/Flow Models
 
 - *[Li, Tianhong et al. (2024)](https://arxiv.org/abs/2406.11838)*  
